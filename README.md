@@ -1,6 +1,8 @@
 # Secure File Zipper Application
 
 A modern and secure application for hiding files within images with password protection.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a17168ed-6330-40d0-86d8-7c8b72651c00" />
+
 
 ## Features
 
@@ -78,4 +80,6 @@ A modern and secure application for hiding files within images with password pro
 - Pillow
 - tkinterdnd2
 - bcrypt
-- sqlite3 
+
+- sqlite3
+
